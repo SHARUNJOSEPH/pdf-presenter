@@ -159,6 +159,7 @@ Choose your operating system to begin an immediate 1-click download:
   - 🛑 **Quick Exit (`Esc`)**: Press Esc anytime to close modals or exit presenter view cleanly.
   - ⛶ **Fullscreen Toggle (`F11`)**: Borderless distraction-free presenter view.
 - **Bitfocus Companion & Stream Deck Integration**:
+  - Dedicated [**Bitfocus Companion Module (`companion-module-pdf-presenter-suite`)**](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite) with actions, feedbacks, dynamic variables, and presets ([latest `.tgz` release](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases/latest)).
   - Built-in lightweight HTTP REST & WebSocket API on port `3000`.
   - **1-Click Companion Preset Export**: Generates ready-to-import `.companionconfig` files with 15 pre-styled colored keys (Next, Prev, Blackout, Timers, Laser).
   - 1-Click **"📋 Copy"** buttons for all API endpoints and network IP addresses.
@@ -231,6 +232,11 @@ npm start
 ---
 
 ## 🎛️ Bitfocus Companion / REST API (Port 3000)
+
+Control **PDF Presenter Suite** directly from Elgato Stream Deck or any hardware surface using our dedicated [**Bitfocus Companion Module (`companion-module-pdf-presenter-suite`)**](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite):
+
+- [**📦 Download Latest Companion Module (`.tgz`)**](https://github.com/SHARUNJOSEPH/companion-module-pdf-presenter-suite/releases/latest) — Import directly in Bitfocus Companion (**Modules -> Import module package**), or use the built-in 1-click `.companionconfig` preset exporter in PDF Presenter Suite.
+- **Port Note**: PDF Presenter Suite's REST/Companion API listens on port `3000` by default (set the module's **API Port** to `3000` to match your app settings).
 
 | Endpoint | Method | Description |
 | --- | --- | --- |
